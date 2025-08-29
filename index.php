@@ -98,7 +98,7 @@
         <table>
             <tr>
                 <th>ID</th>
-                <th>Title</th>
+                <th>title</th>
                 <th>Content</th>
                 <th>Date</th>
                 <th>Actions</th>
